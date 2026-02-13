@@ -49,8 +49,8 @@ trading_bot/
 ### 2. Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/trading_bot.git
-cd trading_bot
+git clone https://github.com/Ananya419/Trading_Bot.git
+cd Trading_Bot
 ```
 
 ### 3. Create a Virtual Environment (recommended)
