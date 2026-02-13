@@ -1,0 +1,85 @@
+2026-02-13 19:10:51 | DEBUG    | trading_bot.setup_logging:60 | Logging initialized — file: logs\trading_bot.log
+2026-02-13 19:10:51 | ERROR    | trading_bot.order:135 | API credentials not found in environment variables
+2026-02-13 19:30:51 | DEBUG    | trading_bot.setup_logging:60 | Logging initialized — file: logs\trading_bot.log
+2026-02-13 19:30:51 | INFO     | trading_bot.client.__init__:67 | BinanceFuturesClient initialized (base_url=https://demo-fapi.binance.com)
+2026-02-13 19:30:51 | DEBUG    | trading_bot.client._request:122 | API Request: GET /fapi/v1/time | params={}
+2026-02-13 19:30:52 | DEBUG    | trading_bot.client._request:143 | API Response: HTTP 200 | body={"serverTime":1770991251035}
+2026-02-13 19:30:52 | INFO     | trading_bot.client.sync_time:171 | Time synced with server (offset: -1193ms)
+2026-02-13 19:30:52 | INFO     | trading_bot.orders.place_market_order:44 | Placing MARKET order: BUY 0.001 BTCUSDT
+2026-02-13 19:30:52 | INFO     | trading_bot.client.place_order:217 | Placing order: symbol=BTCUSDT, side=BUY, type=MARKET, qty=0.001, price=None, stopPrice=None
+2026-02-13 19:30:52 | DEBUG    | trading_bot.client._request:122 | API Request: POST /fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1770991251035, 'recvWindow': 10000}
+2026-02-13 19:30:52 | DEBUG    | trading_bot.client._request:143 | API Response: HTTP 400 | body={"code":-4164,"msg":"Order's notional must be no smaller than 100 (unless you choose reduce only)."}
+2026-02-13 19:30:52 | ERROR    | trading_bot.client._request:156 | API error: code=-4164, msg=Order's notional must be no smaller than 100 (unless you choose reduce only)., http_status=400
+2026-02-13 19:30:52 | ERROR    | trading_bot.order:182 | Binance API error: Binance API Error [-4164]: Order's notional must be no smaller than 100 (unless you choose reduce only). (HTTP 400)
+2026-02-13 19:32:04 | DEBUG    | trading_bot.setup_logging:60 | Logging initialized — file: logs\trading_bot.log
+2026-02-13 19:32:04 | INFO     | trading_bot.client.__init__:67 | BinanceFuturesClient initialized (base_url=https://demo-fapi.binance.com)
+2026-02-13 19:32:04 | DEBUG    | trading_bot.client._request:122 | API Request: GET /fapi/v1/time | params={}
+2026-02-13 19:32:05 | DEBUG    | trading_bot.client._request:143 | API Response: HTTP 200 | body={"serverTime":1770991324201}
+2026-02-13 19:32:05 | INFO     | trading_bot.client.sync_time:171 | Time synced with server (offset: -1199ms)
+2026-02-13 19:32:05 | INFO     | trading_bot.orders.place_market_order:44 | Placing MARKET order: BUY 0.002 BTCUSDT
+2026-02-13 19:32:05 | INFO     | trading_bot.client.place_order:217 | Placing order: symbol=BTCUSDT, side=BUY, type=MARKET, qty=0.002, price=None, stopPrice=None
+2026-02-13 19:32:05 | DEBUG    | trading_bot.client._request:122 | API Request: POST /fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.002, 'timestamp': 1770991324204, 'recvWindow': 10000}
+2026-02-13 19:32:05 | DEBUG    | trading_bot.client._request:143 | API Response: HTTP 200 | body={"orderId":12244287910,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"kKmRc3crZjU7nybKoeIM3U","price":"0.00","avgPrice":"0.00","origQty":"0.002","executedQty":"0.000","cumQty":"0.000","cumQuote":"0.00000","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updateTim
+2026-02-13 19:32:05 | INFO     | trading_bot.client.place_order:224 | Order placed successfully: orderId=12244287910, status=NEW
+2026-02-13 19:32:05 | INFO     | trading_bot.orders.format_order_response:167 | Order response formatted: {'orderId': 12244287910, 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'status': 'NEW', 'quantity': '0.002', 'executedQty': '0.000', 'price': '0.00', 'avgPrice': '0.00', 'stopPrice': '0.00', 'timeInForce': 'GTC', 'updateTime': 1770991324362}
+2026-02-13 19:32:05 | INFO     | trading_bot.order:166 | Order completed successfully: orderId=12244287910
+2026-02-13 19:32:49 | DEBUG    | trading_bot.setup_logging:60 | Logging initialized — file: logs\trading_bot.log
+2026-02-13 19:32:49 | INFO     | trading_bot.client.__init__:67 | BinanceFuturesClient initialized (base_url=https://demo-fapi.binance.com)
+2026-02-13 19:32:49 | DEBUG    | trading_bot.client._request:122 | API Request: GET /fapi/v1/time | params={}
+2026-02-13 19:32:50 | DEBUG    | trading_bot.client._request:143 | API Response: HTTP 200 | body={"serverTime":1770991369262}
+2026-02-13 19:32:50 | INFO     | trading_bot.client.sync_time:171 | Time synced with server (offset: -1199ms)
+2026-02-13 19:32:50 | INFO     | trading_bot.orders.place_limit_order:78 | Placing LIMIT order: BUY 0.002 BTCUSDT @ 50000.0
+2026-02-13 19:32:50 | INFO     | trading_bot.client.place_order:217 | Placing order: symbol=BTCUSDT, side=BUY, type=LIMIT, qty=0.002, price=50000.0, stopPrice=None
+2026-02-13 19:32:50 | DEBUG    | trading_bot.client._request:122 | API Request: POST /fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': 0.002, 'price': 50000.0, 'timeInForce': 'GTC', 'timestamp': 1770991369265, 'recvWindow': 10000}
+2026-02-13 19:32:50 | DEBUG    | trading_bot.client._request:143 | API Response: HTTP 200 | body={"orderId":12244301532,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"KdKAlPMwYTzSij0x8EvoyU","price":"50000.00","avgPrice":"0.00","origQty":"0.002","executedQty":"0.000","cumQty":"0.000","cumQuote":"0.00000","timeInForce":"GTC","type":"LIMIT","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updateT
+2026-02-13 19:32:50 | INFO     | trading_bot.client.place_order:224 | Order placed successfully: orderId=12244301532, status=NEW
+2026-02-13 19:32:50 | INFO     | trading_bot.orders.format_order_response:167 | Order response formatted: {'orderId': 12244301532, 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'status': 'NEW', 'quantity': '0.002', 'executedQty': '0.000', 'price': '50000.00', 'avgPrice': '0.00', 'stopPrice': '0.00', 'timeInForce': 'GTC', 'updateTime': 1770991369443}
+2026-02-13 19:32:50 | INFO     | trading_bot.order:166 | Order completed successfully: orderId=12244301532
+2026-02-13 19:40:49 | DEBUG    | trading_bot.setup_logging:60 | Logging initialized — file: logs\trading_bot.log
+2026-02-13 19:40:49 | INFO     | trading_bot.client.__init__:67 | BinanceFuturesClient initialized (base_url=https://demo-fapi.binance.com)
+2026-02-13 19:40:49 | DEBUG    | trading_bot.client._request:122 | API Request: GET /fapi/v1/time | params={}
+2026-02-13 19:40:50 | DEBUG    | trading_bot.client._request:143 | API Response: HTTP 200 | body={"serverTime":1770991849205}
+2026-02-13 19:40:50 | INFO     | trading_bot.client.sync_time:171 | Time synced with server (offset: -1191ms)
+2026-02-13 19:40:50 | INFO     | trading_bot.orders.place_market_order:44 | Placing MARKET order: BUY 0.1 ETHUSDT
+2026-02-13 19:40:50 | INFO     | trading_bot.client.place_order:217 | Placing order: symbol=ETHUSDT, side=BUY, type=MARKET, qty=0.1, price=None, stopPrice=None
+2026-02-13 19:40:50 | DEBUG    | trading_bot.client._request:122 | API Request: POST /fapi/v1/order | params={'symbol': 'ETHUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.1, 'timestamp': 1770991849207, 'recvWindow': 10000}
+2026-02-13 19:40:50 | DEBUG    | trading_bot.client._request:143 | API Response: HTTP 200 | body={"orderId":8308495690,"symbol":"ETHUSDT","status":"NEW","clientOrderId":"F4q1t6EZQ4fQOLCqNEKq2m","price":"0.00","avgPrice":"0.00","origQty":"0.100","executedQty":"0.000","cumQty":"0.000","cumQuote":"0.00000","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updateTime
+2026-02-13 19:40:50 | INFO     | trading_bot.client.place_order:224 | Order placed successfully: orderId=8308495690, status=NEW
+2026-02-13 19:40:50 | INFO     | trading_bot.orders.format_order_response:167 | Order response formatted: {'orderId': 8308495690, 'symbol': 'ETHUSDT', 'side': 'BUY', 'type': 'MARKET', 'status': 'NEW', 'quantity': '0.100', 'executedQty': '0.000', 'price': '0.00', 'avgPrice': '0.00', 'stopPrice': '0.00', 'timeInForce': 'GTC', 'updateTime': 1770991849399}
+2026-02-13 19:40:50 | INFO     | trading_bot.order:166 | Order completed successfully: orderId=8308495690
+2026-02-13 19:41:01 | DEBUG    | trading_bot.setup_logging:60 | Logging initialized — file: logs\trading_bot.log
+2026-02-13 19:41:01 | INFO     | trading_bot.client.__init__:67 | BinanceFuturesClient initialized (base_url=https://demo-fapi.binance.com)
+2026-02-13 19:41:01 | DEBUG    | trading_bot.client._request:122 | API Request: GET /fapi/v1/time | params={}
+2026-02-13 19:41:02 | DEBUG    | trading_bot.client._request:143 | API Response: HTTP 200 | body={"serverTime":1770991860906}
+2026-02-13 19:41:02 | INFO     | trading_bot.client.sync_time:171 | Time synced with server (offset: -1192ms)
+2026-02-13 19:41:02 | INFO     | trading_bot.orders.place_limit_order:78 | Placing LIMIT order: SELL 0.002 BTCUSDT @ 120000.0
+2026-02-13 19:41:02 | INFO     | trading_bot.client.place_order:217 | Placing order: symbol=BTCUSDT, side=SELL, type=LIMIT, qty=0.002, price=120000.0, stopPrice=None
+2026-02-13 19:41:02 | DEBUG    | trading_bot.client._request:122 | API Request: POST /fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.002, 'price': 120000.0, 'timeInForce': 'GTC', 'timestamp': 1770991860909, 'recvWindow': 10000}
+2026-02-13 19:41:02 | DEBUG    | trading_bot.client._request:143 | API Response: HTTP 200 | body={"orderId":12244460678,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"p1iQGClrJGlha35p3RKaLX","price":"120000.00","avgPrice":"0.00","origQty":"0.002","executedQty":"0.000","cumQty":"0.000","cumQuote":"0.00000","timeInForce":"GTC","type":"LIMIT","reduceOnly":false,"closePosition":false,"side":"SELL","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updat
+2026-02-13 19:41:02 | INFO     | trading_bot.client.place_order:224 | Order placed successfully: orderId=12244460678, status=NEW
+2026-02-13 19:41:02 | INFO     | trading_bot.orders.format_order_response:167 | Order response formatted: {'orderId': 12244460678, 'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'status': 'NEW', 'quantity': '0.002', 'executedQty': '0.000', 'price': '120000.00', 'avgPrice': '0.00', 'stopPrice': '0.00', 'timeInForce': 'GTC', 'updateTime': 1770991861077}
+2026-02-13 19:41:02 | INFO     | trading_bot.order:166 | Order completed successfully: orderId=12244460678
+2026-02-13 19:42:27 | DEBUG    | trading_bot.setup_logging:60 | Logging initialized — file: logs\trading_bot.log
+2026-02-13 19:42:27 | INFO     | trading_bot.client.__init__:67 | BinanceFuturesClient initialized (base_url=https://demo-fapi.binance.com)
+2026-02-13 19:42:27 | DEBUG    | trading_bot.client._request:122 | API Request: GET /fapi/v1/time | params={}
+2026-02-13 19:42:27 | DEBUG    | trading_bot.client._request:143 | API Response: HTTP 200 | body={"serverTime":1770991946634}
+2026-02-13 19:42:27 | INFO     | trading_bot.client.sync_time:171 | Time synced with server (offset: -1190ms)
+2026-02-13 19:42:27 | INFO     | trading_bot.orders.place_market_order:44 | Placing MARKET order: BUY 0.1 ETHUSDT
+2026-02-13 19:42:27 | INFO     | trading_bot.client.place_order:217 | Placing order: symbol=ETHUSDT, side=BUY, type=MARKET, qty=0.1, price=None, stopPrice=None
+2026-02-13 19:42:27 | DEBUG    | trading_bot.client._request:122 | API Request: POST /fapi/v1/order | params={'symbol': 'ETHUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.1, 'timestamp': 1770991946634, 'recvWindow': 10000}
+2026-02-13 19:42:28 | DEBUG    | trading_bot.client._request:143 | API Response: HTTP 200 | body={"orderId":8308506883,"symbol":"ETHUSDT","status":"NEW","clientOrderId":"4xGmVhZdjLC8CFcKDNI23z","price":"0.00","avgPrice":"0.00","origQty":"0.100","executedQty":"0.000","cumQty":"0.000","cumQuote":"0.00000","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updateTime
+2026-02-13 19:42:28 | INFO     | trading_bot.client.place_order:224 | Order placed successfully: orderId=8308506883, status=NEW
+2026-02-13 19:42:28 | INFO     | trading_bot.orders.format_order_response:167 | Order response formatted: {'orderId': 8308506883, 'symbol': 'ETHUSDT', 'side': 'BUY', 'type': 'MARKET', 'status': 'NEW', 'quantity': '0.100', 'executedQty': '0.000', 'price': '0.00', 'avgPrice': '0.00', 'stopPrice': '0.00', 'timeInForce': 'GTC', 'updateTime': 1770991946815}
+2026-02-13 19:42:28 | INFO     | trading_bot.order:166 | Order completed successfully: orderId=8308506883
+2026-02-13 19:42:28 | DEBUG    | trading_bot.setup_logging:60 | Logging initialized — file: logs\trading_bot.log
+2026-02-13 19:42:28 | INFO     | trading_bot.client.__init__:67 | BinanceFuturesClient initialized (base_url=https://demo-fapi.binance.com)
+2026-02-13 19:42:28 | DEBUG    | trading_bot.client._request:122 | API Request: GET /fapi/v1/time | params={}
+2026-02-13 19:42:29 | DEBUG    | trading_bot.client._request:143 | API Response: HTTP 200 | body={"serverTime":1770991947947}
+2026-02-13 19:42:29 | INFO     | trading_bot.client.sync_time:171 | Time synced with server (offset: -1191ms)
+2026-02-13 19:42:29 | INFO     | trading_bot.orders.place_limit_order:78 | Placing LIMIT order: SELL 0.002 BTCUSDT @ 120000.0
+2026-02-13 19:42:29 | INFO     | trading_bot.client.place_order:217 | Placing order: symbol=BTCUSDT, side=SELL, type=LIMIT, qty=0.002, price=120000.0, stopPrice=None
+2026-02-13 19:42:29 | DEBUG    | trading_bot.client._request:122 | API Request: POST /fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.002, 'price': 120000.0, 'timeInForce': 'GTC', 'timestamp': 1770991947948, 'recvWindow': 10000}
+2026-02-13 19:42:29 | DEBUG    | trading_bot.client._request:143 | API Response: HTTP 200 | body={"orderId":12244488130,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"JtoaAp1Z64wuywKcDFV7Gb","price":"120000.00","avgPrice":"0.00","origQty":"0.002","executedQty":"0.000","cumQty":"0.000","cumQuote":"0.00000","timeInForce":"GTC","type":"LIMIT","reduceOnly":false,"closePosition":false,"side":"SELL","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updat
+2026-02-13 19:42:29 | INFO     | trading_bot.client.place_order:224 | Order placed successfully: orderId=12244488130, status=NEW
+2026-02-13 19:42:29 | INFO     | trading_bot.orders.format_order_response:167 | Order response formatted: {'orderId': 12244488130, 'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'status': 'NEW', 'quantity': '0.002', 'executedQty': '0.000', 'price': '120000.00', 'avgPrice': '0.00', 'stopPrice': '0.00', 'timeInForce': 'GTC', 'updateTime': 1770991948099}
+2026-02-13 19:42:29 | INFO     | trading_bot.order:166 | Order completed successfully: orderId=12244488130
